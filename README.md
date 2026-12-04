@@ -191,7 +191,7 @@ researchgap-agent/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/researchgap-agent.git
+git clone https://github.com/Daya-12345/ResearchGap-Agent.git
 cd researchgap-agent
 ```
 
